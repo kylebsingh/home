@@ -10,4 +10,4 @@ skills, engineering rule-books, and cross-repo docs.
 - **Cross-repo rule:** Before reading or editing another repo, read its local `AGENTS.md` (or repo-level instructions). Local repo instructions override general defaults here when they conflict.
 
 ## Always-On Rule-Books
-- Obey `./rule-books/a-philosophy-of-software-design.md`
+- Obey @rule-books/a-philosophy-of-software-design.md
