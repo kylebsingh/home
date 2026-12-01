@@ -9,6 +9,9 @@ skills, engineering rule-books, and cross-repo docs.
 - `docs/repos.md` — Local repo paths, tech stacks, and build/test/lint commands.
 - **Cross-repo rule:** Before reading or editing another repo, read its local `AGENTS.md` (or repo-level instructions). Local repo instructions override general defaults here when they conflict.
 
+## Authorship
+All commits, pull requests, issues, and comments are published as the user alone. Never add AI attribution: no `Co-Authored-By` trailers, no "Generated with …" lines, and no agent/model names in commit messages, PR bodies, or authorship metadata.
+
 ## Always-On Rule-Books
 - Obey @rule-books/a-philosophy-of-software-design.md
 
