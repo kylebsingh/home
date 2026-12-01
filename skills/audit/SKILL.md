@@ -5,7 +5,7 @@ description: Audit a repo's code quality against the always-on rule-book and sco
 
 # Audit
 
-Grades a whole codebase against `rule-books/a-philosophy-of-software-design.md`.
+Grades a whole codebase against the always-on rule-book, `~/.agents/rule-books/a-philosophy-of-software-design.md`.
 Its rubric and measurements stay fixed, so a score this month can be compared
 with last month's. To review a diff or PR, use a code-review workflow instead.
 
@@ -15,8 +15,8 @@ with last month's. To review a diff or PR, use a code-review workflow instead.
    - Read the repo's `AGENTS.md`.
    - Record the branch and commit you audited.
    - The repo's own rules are part of the standard: hold it to both.
-2. **Measure.** Run `.agents/skills/audit/measure.sh <repo> [source-dirs]` from
-   this repo, passing source dirs when they aren't `src`.
+2. **Measure.** Run `~/.agents/skills/audit/measure.sh <repo> [source-dirs]`,
+   passing source dirs when they aren't `src`.
    - Its numbers are leads, not findings. Generated files (catalogs, vendored code) inflate them; name any you exclude.
    - Grep can't measure interface width. Find it by reading: for each large or central module, count its public interface's members and how many only forward to another module.
 3. **Run the checks.** Run the repo's typecheck, lint, and unit tests, as named in its `AGENTS.md` or build config (for example, the `scripts` in `package.json`). Report the results as they came out, including what you skipped (for example, e2e tests that need a display).
